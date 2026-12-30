@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --page: #131210;
+    --panel: #1c1a17;
+    --raised: #27241f;
+    --field: #0f0e0c;
+    --rule: #37332c;
+    --edge: #857c6f;
+    --ink: #f5f1ea;
+    --soft: #b5aca0;
+    --accent: #ff9142;
+    --accent-bright: #ffab6e;
+    --on-accent: #1d0f04;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: var(--page);
+    color: var(--ink);
+    font-family: "Anek", "Nirmala UI", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  button, textarea, input {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .theme-card {
+    @apply rounded-xl border;
+    background: var(--panel);
+    border-color: var(--rule);
+  }
+
+  .finding-pill {
+    @apply inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-medium border;
+  }
+  .finding-aadhaar { @apply bg-red-50 text-red-700 border-red-200; }
+  .finding-pan { @apply bg-orange-50 text-orange-700 border-orange-200; }
+  .finding-phone { @apply bg-amber-50 text-amber-700 border-amber-200; }
+  .finding-email { @apply bg-blue-50 text-blue-700 border-blue-200; }
+  .finding-upi { @apply bg-indigo-50 text-indigo-700 border-indigo-200; }
+  .finding-ifsc { @apply bg-emerald-50 text-emerald-700 border-emerald-200; }
+  .finding-bank-account { @apply bg-rose-50 text-rose-700 border-rose-200; }
+  .finding-card { @apply bg-pink-50 text-pink-700 border-pink-200; }
+  .finding-name { @apply bg-violet-50 text-violet-700 border-violet-200; }
+}
+
+/* Reference-inspired dark theme: charcoal surfaces, warm orange actions,
+   and restrained gray typography. */
+.bg-gray-50 { background-color: var(--page) !important; }
+.bg-gray-100 { background-color: var(--raised) !important; }
+.bg-gray-200 { background-color: var(--rule) !important; }
+.bg-white { background-color: var(--panel) !important; }
+.bg-brand-50 { background-color: #24180f !important; }
+.bg-brand-100 { background-color: #342217 !important; }
+.bg-brand-600 { background-color: var(--accent) !important; }
+.hover\:bg-brand-500:hover { background-color: var(--accent-bright) !important; }
+.text-gray-900, .text-gray-800 { color: var(--ink) !important; }
+.text-gray-700, .text-gray-600 { color: var(--soft) !important; }
+.text-gray-500, .text-gray-400 { color: #857c6f !important; }
+.text-brand-600 { color: var(--accent) !important; }
+.hover\:text-brand-500:hover { color: var(--accent-bright) !important; }
+.border-gray-100, .border-gray-200, .border-gray-300, .border-gray-800 { border-color: var(--rule) !important; }
+.focus\:ring-brand-500:focus { --tw-ring-color: var(--accent) !important; }
+.focus\:ring-brand-400:focus { --tw-ring-color: var(--accent-bright) !important; }
+.focus\:border-brand-500:focus { border-color: var(--accent) !important; }
+
+.bg-amber-50 { background-color: #321f11 !important; }
+.border-amber-200 { border-color: #664427 !important; }
+.text-amber-800, .text-amber-700 { color: #f3b27b !important; }
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}

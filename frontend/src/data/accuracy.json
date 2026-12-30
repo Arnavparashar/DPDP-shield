@@ -1,0 +1,206 @@
+{
+  "recordCount": 300,
+  "types": {
+    "AADHAAR": {
+      "precision": 1.0,
+      "recall": 0.033,
+      "truePositives": 1,
+      "falsePositives": 0,
+      "falseNegatives": 29
+    },
+    "PAN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "truePositives": 30,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    "PHONE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "truePositives": 90,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    "EMAIL": {
+      "precision": 1.0,
+      "recall": 0.667,
+      "truePositives": 60,
+      "falsePositives": 0,
+      "falseNegatives": 30
+    },
+    "UPI": {
+      "precision": 0.333,
+      "recall": 0.5,
+      "truePositives": 30,
+      "falsePositives": 60,
+      "falseNegatives": 30
+    },
+    "IFSC": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "truePositives": 30,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    "BANK_ACCOUNT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "truePositives": 60,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    "CARD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "truePositives": 30,
+      "falsePositives": 0,
+      "falseNegatives": 0
+    },
+    "NAME": {
+      "precision": 0,
+      "recall": 0.0,
+      "truePositives": 0,
+      "falsePositives": 0,
+      "falseNegatives": 180
+    }
+  },
+  "misses": [
+    {
+      "id": "synthetic-1",
+      "text": "Please call Aarav Sharma at 9876543210; the email on file is aarav@example.com.",
+      "missed": [
+        {
+          "type": "EMAIL",
+          "text": "aarav@example.com"
+        },
+        {
+          "type": "NAME",
+          "text": "Aarav Sharma"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-2",
+      "text": "PAN PQRSX9876N belongs to Priya Singh, aur UPI priya@paytm hai.",
+      "missed": [
+        {
+          "type": "NAME",
+          "text": "Priya Singh"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-4",
+      "text": "Card 4111 1111 1111 1111 was used by Neha Patel for the payment.",
+      "missed": [
+        {
+          "type": "NAME",
+          "text": "Neha Patel"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-5",
+      "text": "Kripya Aadhaar 234567890164 aur mobile 9876543210 update karein.",
+      "missed": [
+        {
+          "type": "AADHAAR",
+          "text": "234567890164"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-6",
+      "text": "Aarav Sharma ka email hai rohan@demo.in aur UPI rohan.yadav@upi.",
+      "missed": [
+        {
+          "type": "NAME",
+          "text": "Aarav Sharma"
+        },
+        {
+          "type": "UPI",
+          "text": "rohan.yadav@upi"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-7",
+      "text": "Shipment for Priya Singh is with aarav@example.com; order ID ORD-458706.",
+      "missed": [
+        {
+          "type": "NAME",
+          "text": "Priya Singh"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-9",
+      "text": "Contact Neha Patel on 9876543210 regarding ticket TKT-458708.",
+      "missed": [
+        {
+          "type": "NAME",
+          "text": "Neha Patel"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-11",
+      "text": "Please call Aarav Sharma at +91 98765-43210; the email on file is priya.singh@example.in.",
+      "missed": [
+        {
+          "type": "EMAIL",
+          "text": "priya.singh@example.in"
+        },
+        {
+          "type": "NAME",
+          "text": "Aarav Sharma"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-12",
+      "text": "PAN LMNOP4567Q belongs to Priya Singh, aur UPI rohan.yadav@upi hai.",
+      "missed": [
+        {
+          "type": "NAME",
+          "text": "Priya Singh"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-14",
+      "text": "Card 4111 1111 1111 1111 was used by Neha Patel for the payment.",
+      "missed": [
+        {
+          "type": "NAME",
+          "text": "Neha Patel"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-15",
+      "text": "Kripya Aadhaar 234567890264 aur mobile +91 98765-43210 update karein.",
+      "missed": [
+        {
+          "type": "AADHAAR",
+          "text": "234567890264"
+        }
+      ]
+    },
+    {
+      "id": "synthetic-16",
+      "text": "Aarav Sharma ka email hai aarav@example.com aur UPI aarav@okaxis.",
+      "missed": [
+        {
+          "type": "NAME",
+          "text": "Aarav Sharma"
+        },
+        {
+          "type": "UPI",
+          "text": "aarav@okaxis"
+        }
+      ]
+    }
+  ]
+}
